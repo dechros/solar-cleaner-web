@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard Page</title>
+    <link rel="stylesheet" type="text/css" href="../css/var.css">
+    <link rel="stylesheet" type="text/css" href="../css/dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/dashboard.js"></script>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <td colspan="1" rowspan="3">
+                <div class="cell">
+                    <div class="top-div">
+                        <p>Machine List</p>
+                        <div class="rectangle-line"></div>
+                    </div>
+                    <div class="middle-div">
+                        <!-- Here will be filled by JS -->
+                    </div>
+                    <div class="bottom-div">
+                        <div class="rectangle-line"></div>
+                        <button id="clearErrorsBtn">Clear Errors</button>
+                        <button id="deleteMachineBtn">Delete Machine</button>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" rowspan="2">
+                <div class="cell">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
